@@ -4,7 +4,7 @@ from langchain_nvidia_ai_endpoints import ChatNVIDIA
 from tools.search_tool import search_tool
 
 load_dotenv()
-llm = ChatNVIDIA(model="meta/llama-3.1-8b-instruct")
+llm = ChatNVIDIA(model="meta/llama-3.1-8b-instruct", max_tokens=4096)
 
 
 def actor_search(role):

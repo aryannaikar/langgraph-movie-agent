@@ -5,7 +5,7 @@ from langchain_core.prompts import PromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 
 load_dotenv()
-llm = ChatNVIDIA(model="meta/llama-3.1-8b-instruct")
+llm = ChatNVIDIA(model="meta/llama-3.1-8b-instruct", max_tokens=4096)
 
 prompt = PromptTemplate(
     template="""
